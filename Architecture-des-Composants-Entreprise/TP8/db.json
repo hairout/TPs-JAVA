@@ -1,0 +1,32 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "firstname": "Ismail",
+      "lastname": "Hairout",
+      "identityRef": "1",
+      "username": "ESPARTA"
+    },
+    {
+      "id": 2,
+      "firstname": "Karim",
+      "lastname": "Dlal",
+      "identityRef": "2",
+      "username": "WAKFU"
+    },
+    {
+      "id": 3,
+      "firstname": "Ismail",
+      "lastname": "Touab",
+      "identityRef": "3",
+      "username": "GOKU"
+    },
+    {
+      "id": 4,
+      "firstname": "Taha",
+      "lastname": "Rmani",
+      "identityRef": "4",
+      "username": "SAKURAGU"
+    }
+  ]
+}
